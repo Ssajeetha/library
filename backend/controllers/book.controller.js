@@ -43,7 +43,7 @@ export const updateBook = async (req, res) => {
         const updatedBook = await Book.findByIdAndUpdate(
             req.params.id,
             req.body,
-            { new: true, runValidators: true } // Return the updated book & check Schema rules
+            { returnDocument: 'after', runValidators: true } // Return the updated book & check Schema rules
         );
         if (!updatedBook) {
             return res.status(404).json({ error: 'Book not found.' });
