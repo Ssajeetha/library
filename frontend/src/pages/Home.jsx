@@ -99,6 +99,7 @@ export default function Home({ auth }) {
     return (
         <div className="page">
             <section className="hero">
+                <p>Live Cloud Release — Powered by MongoDB Atlas &amp; Vercel CI/CD.</p>
                 <img src="/logo.png" alt="GhostRider Logo" className="hero-logo" />
                 <div>
                     <h1>Welcome to GhostRider Library</h1>
